@@ -108,5 +108,5 @@ See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
-Harshit Kumar Tiwari
+Harshit Tiwari
 LinkedIn:-https://linkedin.com/in/harshit-tiwari-8206b1329
