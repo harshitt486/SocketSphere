@@ -43,11 +43,10 @@ The project uses only Python's standard library.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/SocketSphere.git
+git clone https://github.com/harshitt486/SocketSphere.git
 cd SocketSphere
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
 
 ### 2. Start the server
 
