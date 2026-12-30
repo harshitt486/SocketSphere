@@ -192,7 +192,7 @@ See the [LICENSE](LICENSE) file for details.
 **Harshit Tiwari**
 
 - GitHub: [@harshitt486](https://github.com/harshitt486)
-- LinkedIn: [Connect with me]([https://www.linkedin.com/](https://linkedin.com/in/harshit-tiwari-8206b1329))
+- LinkedIn: [Connect](https://www.linkedin.com/](https://linkedin.com/in/harshit-tiwari-8206b1329))
 
 ---
 
