@@ -104,10 +104,10 @@ The following are ideas for future versions and are not included in the current 
 
 ## License
 
-No license has been specified. Add a license file if you want to define how others may use, modify, and distribute this project.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
-**YOUR NAME**
-
-Replace this placeholder with your name and, if desired, links to your GitHub and LinkedIn profiles.
+Harshit Kumar Tiwari
+LinkedIn:-https://linkedin.com/in/harshit-tiwari-8206b1329
